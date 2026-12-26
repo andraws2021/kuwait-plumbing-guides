@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 440" width="880" height="440" role="img" aria-label="رسم توضيحي عن تسليك مجاري الفروانية في الكويت">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f5c4a"/><stop offset="1" stop-color="#123f56"/>
+    </linearGradient>
+  </defs>
+  <rect width="880" height="440" fill="url(#g)"/>
+  <rect x="150" y="196" width="580" height="46" rx="23" fill="#ffffff" opacity="0.92"/><rect x="150" y="212" width="580" height="14" rx="7" fill="#0f5c4a" opacity="0.55"/><circle cx="250" cy="219" r="46" fill="none" stroke="#ffffff" stroke-width="10" opacity="0.85"/><circle cx="690" cy="219" r="30" fill="#ffffff" opacity="0.85"/>
+  <text x="440" y="392" text-anchor="middle" direction="rtl" fill="#ffffff" font-size="30"
+        font-family="'Segoe UI','Noto Naskh Arabic',Tahoma,Arial,sans-serif">تسليك مجاري الفروانية</text>
+</svg>
