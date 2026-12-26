@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://andraws2021.github.io/kuwait-plumbing-guides/sitemap.xml
